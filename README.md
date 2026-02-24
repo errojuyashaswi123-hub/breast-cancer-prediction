@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎗️ Breast Cancer Prediction App
 
 A machine learning web application that predicts whether a breast tumor is **Benign** or **Malignant** based on diagnostic cell nucleus measurements.
@@ -70,3 +71,7 @@ This tool is for **educational purposes only** and should NOT be used as a subst
 
 ---
 Built with ❤️ using Streamlit, scikit-learn, and Plotly
+=======
+# breast-cancer-prediction
+ML web app to predict breast cancer from diagnostic measurements
+>>>>>>> 0ab79ceed4e6b0e06d3cd8a7271f44b4d7db60a7
